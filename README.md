@@ -33,7 +33,7 @@ Play on your computer with VisualBoyAdvance-M (or similar), then continue on you
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gba-sync.git
+git clone https://github.com/Dogo654/gba-sync.git
 cd gba-sync
 ```
 
