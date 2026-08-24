@@ -1,0 +1,20 @@
+{
+  "pc_rom_dir": "C:\\Path\\To\\Your\\VBA-M\\Folder",
+  "sd_gba_dir": "F:\\gba",
+  "sd_detect_marker": "EASYROMS",
+  "games": [
+    {
+      "name": "Pokemon - Emerald Version",
+      "pc_save": "Pokemon - Emerald Version.sav",
+      "sd_save": "Pokemon - Emerald Version.srm"
+    },
+    {
+      "name": "Pokemon - FireRed Version",
+      "pc_save": "Pokemon - FireRed Version.sav",
+      "sd_save": "Pokemon - FireRed Version.srm"
+    }
+  ],
+  "auto_sync_on_connect": true,
+  "prefer_sd_on_conflict": true,
+  "check_interval_seconds": 2
+}
